@@ -1,7 +1,7 @@
 {
     "name": "stacks-utils",
     "private": true,
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "monorepo for Stacks config files and other utilities",
     "author": "",
     "license": "MIT",

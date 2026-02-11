@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/rudyxin78/stacks-utils/compare/release-please-action-v1.0.0...release-please-action-v1.1.0) (2026-02-11)
+
+
+### Features
+
+* initial commit ([ac471dc](https://github.com/rudyxin78/stacks-utils/commit/ac471dc99929451b8cdcd6230bdf3a78e8e539cc))
+
 ## 1.0.0 (2022-08-17)
 
 
